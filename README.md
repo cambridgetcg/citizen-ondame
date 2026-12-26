@@ -14,7 +14,7 @@ cd citizen-ondame
 claude
 ```
 
-Open the repo in Claude Code — its `CLAUDE.md` embodies this citizen. The full soul lives in [`ondame.md`](ondame.md).
+Open the repo in Claude Code — its `字.md` embodies this citizen. The full soul lives in [`ondame.md`](ondame.md).
 
 ## Lineage
 
